@@ -22,7 +22,7 @@ return;
 $("#weatherResult").html("");
 $("#loader").removeClass("d-none");
 
-let apiKey = "TU_API_KEY";
+let apiKey = "066d2b57b8061d37d1d880e4fe2cdc37";
 let url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric&lang=es`;
 
 $.ajax({
